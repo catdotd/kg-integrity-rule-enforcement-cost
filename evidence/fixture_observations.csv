@@ -1,0 +1,8 @@
+rule,expected_violations,reported_observed_violations
+1,1,1
+2,2,2
+3,3,3
+4,1,1
+5,2,2
+6,3,3
+7,3,3

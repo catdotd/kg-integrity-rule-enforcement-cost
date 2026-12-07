@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+benchmark_results/
+.DS_Store
+*.dump
+*.backup
+setup_artifacts/
+
+experiment_workspace*/
